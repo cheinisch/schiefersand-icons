@@ -27,6 +27,17 @@ entity: light.wohnzimmer
 icon: sand:sofa
 ```
 
+## Icons in den Seiten-Reitern
+
+Home Assistant zeichnet die Reiter oft, bevor Ressourcen geladen sind; `sand:`-Icons bleiben dort dann leer.
+Abhilfe: das Icon-Set zusätzlich früh laden und Home Assistant neu starten.
+
+```yaml
+frontend:
+  extra_module_url:
+    - /hacsfiles/schiefersand-icons/schiefersand-icons.js
+```
+
 ## Alle Namen
 
 `activity`, `air-vent`, `app-window`, `arrow-left`, `bath`, `battery`, `battery-charging`, `battery-full`, `bed-double`, `bell`, `blinds`, `briefcase`, `calendar`, `camera`, `car`, `car-front`, `check`, `chevron-left`, `chevron-right`, `clock`, `cloud`, `cloud-drizzle`, `cloud-fog`, `cloud-lightning`, `cloud-moon`, `cloud-rain`, `cloud-snow`, `cloud-sun`, `cpu`, `database`, `door-closed`, `door-open`, `droplets`, `fan`, `fence`, `flame`, `fuel`, `gamepad-2`, `gauge`, `hard-drive`, `heater`, `home`, `info`, `lamp`, `lamp-ceiling`, `lamp-desk`, `lamp-floor`, `lamp-wall-up`, `layout-dashboard`, `layout-grid`, `leaf`, `lightbulb`, `lightbulb-off`, `lock`, `mail`, `maximize`, `menu`, `microwave`, `minus`, `monitor`, `moon`, `music`, `network`, `package`, `panel-left`, `pause`, `play`, `plug`, `plus`, `power`, `rabbit`, `refrigerator`, `router`, `server`, `settings`, `shield`, `shield-check`, `smartphone`, `snowflake`, `sofa`, `solar-panel`, `sparkles`, `spotlight`, `sun`, `sunrise`, `sunset`, `tablet`, `thermometer`, `thermometer-sun`, `trash-2`, `trees`, `triangle-alert`, `tv`, `umbrella`, `unlock`, `user`, `users`, `utensils`, `utility-pole`, `warehouse`, `washing-machine`, `wifi`, `wind`, `x`, `zap`
