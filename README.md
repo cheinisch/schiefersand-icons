@@ -4,6 +4,8 @@
 [Schiefersand-Theme](https://github.com/cheinisch/schiefersand-theme) und zu den
 [Schiefersand Cards](https://github.com/cheinisch/schiefersand-cards).
 
+![Alle Schiefersand Icons](images/icons.png)
+
 ## Installation über HACS
 
 1. HACS → ⋮ → **Benutzerdefinierte Repositories**.
