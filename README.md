@@ -4,6 +4,8 @@
 [Schiefersand theme](https://github.com/cheinisch/schiefersand-theme) and the
 [Schiefersand Cards](https://github.com/cheinisch/schiefersand-cards).
 
+**[Live demo](https://dev.christian-heinisch.de/ha/schiefersand)** – the dashboard in the Schiefersand design, clickable in the browser.
+
 ![All Schiefersand icons](images/icons.png)
 
 ## Installation via HACS
